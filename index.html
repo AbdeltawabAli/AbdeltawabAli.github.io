@@ -4,21 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Abdeltawab Ali Bekheit | AI Engineer &amp; Instructor</title>
-  <meta name="description" content="Selected AI and machine learning projects by Abdeltawab Ali Bekheit, including digital twins, Arabic question answering, computer vision, and applied data analysis.">
+  <meta name="description" content="AI engineering portfolio and GitHub project catalog by Abdeltawab Ali Bekheit, featuring digital twins, a graduation project, and applied ML notebooks.">
   <meta name="theme-color" content="#101419">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Abdeltawab Ali Bekheit | AI Engineer &amp; Instructor">
-  <meta property="og:description" content="Selected work in digital twins, language models, computer vision, and applied machine learning.">
+  <meta property="og:description" content="Featured projects and a GitHub catalog covering digital twins, language, vision, and applied machine learning.">
   <link rel="canonical" href="https://abdeltawabali.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    #work,#projects,#about,#contact {scroll-margin-top:76px}
+    .flagship {margin-bottom:24px;display:grid}
+    .flagship-art {display:grid;place-items:center;min-width:0;background:#f3eeeb;padding:12px}
+    .flagship-art img {width:100%;height:auto}
+    .flagship .card-body {align-self:center}
+    .catalog {display:grid;gap:12px}
+    .catalog details {overflow:hidden;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+    .catalog summary {cursor:pointer;display:flex;gap:12px;align-items:center;padding:15px 18px;line-height:1.25;font-weight:650;list-style:none}
+    .catalog summary::-webkit-details-marker {display:none}
+    .catalog summary::before {content:"+";width:1em;flex:none;color:var(--accent)}
+    .catalog details[open] summary::before {content:"−"}
+    .catalog summary:hover {color:var(--accent)}
+    .catalog summary:focus-visible {outline:2px solid var(--accent);outline-offset:-3px}
+    .count {margin-left:auto;flex:none;color:var(--mute);font:500 12px ui-monospace,monospace}
+    .catalog-list {list-style:none;display:grid;margin:0;padding:0 18px}
+    .catalog-list li {min-width:0;border-top:1px solid var(--line);padding:15px 0}
+    .catalog-list a {display:block;width:fit-content;font-weight:650;color:var(--accent)}
+    .catalog-list a:hover {text-decoration:underline}
+    .catalog-list .kind {display:block;margin-top:4px;color:var(--mute);font-size:12px}
+    .catalog-list p {color:#c3cfcb;margin:5px 0 0;font-size:15px}
+    .catalog-links {margin-top:22px;gap:8px 24px}
+    .footer {gap:12px;flex-wrap:wrap}
+    @media(max-width:400px) {nav {gap:12px;font-size:13px}}
+    @media(min-width:720px) {.flagship {grid-template-columns:1fr 1fr}.catalog-list {grid-template-columns:1fr 1fr;gap:0 26px}}
+  </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top" id="top">
   <div class="shell header-row">
     <a class="brand" href="#top" aria-label="Abdeltawab Ali Bekheit, back to top"><span class="monogram" aria-hidden="true">AB<span>.</span></span><span class="brand-name">Abdeltawab Ali Bekheit</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Featured</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
   </div>
 </header>
 <main id="main">
@@ -27,7 +53,7 @@
       <p class="eyebrow"><i aria-hidden="true"></i> AI ENGINEER &amp; INSTRUCTOR</p>
       <h1 id="name">Abdeltawab<br>Ali Bekheit<span>.</span></h1>
       <p class="lead">I build simulations that turn forecasts into control decisions, and explore how language and vision models can solve practical problems.</p>
-      <div class="actions"><a class="button primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a><a class="button ghost" href="https://github.com/AbdeltawabAli">GitHub <span aria-hidden="true">↗</span></a></div>
+      <div class="actions"><a class="button primary" href="#work">Explore featured work <span aria-hidden="true">↓</span></a><a class="button ghost" href="https://github.com/AbdeltawabAli">GitHub <span aria-hidden="true">↗</span></a></div>
     </div>
     <figure class="blueprint">
       <div class="blueprint-head"><span><i aria-hidden="true"></i> SYSTEM SKETCH</span><span>FIG. 01</span></div>
@@ -43,34 +69,130 @@
       <figcaption><span>Forecast-driven control loop</span><small>Concept diagram</small></figcaption>
     </figure>
   </section>
-  <div class="disciplines" aria-label="Areas of work"><div class="shell"><span>Digital twins</span><span>LLMs &amp; AI agents</span><span>Computer vision</span><span>Applied machine learning</span></div></div>
+  <div class="disciplines" aria-label="Areas of work"><div class="shell"><span>Digital twins</span><span>Language models</span><span>Computer vision</span><span>Applied machine learning</span></div></div>
 
   <section class="shell section" id="work" aria-labelledby="work-label">
-    <div class="section-intro"><div><p class="eyebrow"><span class="num">01</span> / FEATURED WORK</p><h2 id="work-label">Digital twins</h2></div><p>Two Blender simulations that use a forecast to decide what happens next.</p></div>
+    <div class="section-intro"><div><p class="eyebrow"><span class="num">01</span> / FEATURED WORK</p><h2 id="work-label">Featured projects</h2></div><p>A team graduation project and two digital twins that use forecasts to control simulated systems.</p></div>
+    <article class="feature flagship">
+      <a class="flagship-art" href="https://github.com/AbdeltawabAli/Vitalysis#screenshots" aria-label="View Vitalysis screenshots"><img src="https://raw.githubusercontent.com/AbdeltawabAli/Vitalysis/main/docs/vitalysis-cover.png" width="1440" height="606" loading="lazy" alt="Vitalysis graduation project cover"></a>
+      <div class="card-body"><p class="eyebrow">01 / TEAM GRADUATION PROJECT</p><h3>Vitalysis</h3><p>Health portal prototype with account and messaging screens and separate Python machine learning experiments. Built with a team for an academic project, not for clinical decisions.</p><ul class="tags" aria-label="Technologies"><li>PHP / MySQL</li><li>Flask</li><li>TensorFlow</li></ul><div class="card-links"><a href="https://github.com/AbdeltawabAli/Vitalysis">Repository <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli/Vitalysis#screenshots">Screenshots <span aria-hidden="true">↗</span></a></div></div>
+    </article>
     <div class="featured">
       <article class="feature">
         <a class="media" href="https://github.com/AbdeltawabAli/dt_agri/blob/main/dg/greenhouse_demo.mp4" aria-label="Watch the greenhouse digital twin demo"><img src="greenhouse.webp" width="1120" height="630" loading="lazy" alt="Blender heat-wave demo showing greenhouse beds with the irrigation pump and fan running"><span class="play" aria-hidden="true">▶</span></a>
-        <div class="card-body"><p class="eyebrow">01 / AGRICULTURE</p><h3>Greenhouse Digital Twin</h3><p>Forecasts soil moisture one hour ahead and uses it to choose when to irrigate. Compares three watering strategies using synthetic readings.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>MQTT</li><li>Blender</li></ul><div class="card-links"><a href="https://github.com/AbdeltawabAli/dt_agri">Source &amp; plots <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli/dt_agri/blob/main/dg/greenhouse_demo.mp4">Heat-wave demo <span aria-hidden="true">↗</span></a></div></div>
+        <div class="card-body"><p class="eyebrow">02 / AGRICULTURE</p><h3>Greenhouse Digital Twin</h3><p>Forecasts soil moisture one hour ahead and uses it to choose when to irrigate. Compares three watering strategies using synthetic readings.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>MQTT</li><li>Blender</li></ul><div class="card-links"><a href="https://github.com/AbdeltawabAli/dt_agri">Source &amp; plots <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli/dt_agri/blob/main/dg/greenhouse_demo.mp4">Heat-wave demo <span aria-hidden="true">↗</span></a></div></div>
       </article>
       <article class="feature">
         <a class="media" href="https://github.com/AbdeltawabAli/digital-twin-computer-lab/blob/main/demo/smart_lab_final.mp4" aria-label="Watch the narrated computer lab digital twin demo in Arabic"><img src="computer-lab.webp" width="1120" height="630" loading="lazy" alt="Blender simulation with all 12 lab workstations occupied; the scene displays temperature and modeled power"><span class="play" aria-hidden="true">▶</span></a>
-        <div class="card-body"><p class="eyebrow">02 / SMART SPACES</p><h3>Computer Lab Digital Twin</h3><p>Models a 12-seat lab and forecasts room temperature, switching cooling, lighting, and workstations as occupancy changes.</p><ul class="tags" aria-label="Technologies"><li>Blender</li><li>Python</li><li>NumPy</li></ul><div class="card-links"><a href="https://github.com/AbdeltawabAli/digital-twin-computer-lab">Source &amp; setup <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli/digital-twin-computer-lab/blob/main/demo/smart_lab_final.mp4">Demo in Arabic <span aria-hidden="true">↗</span></a></div></div>
+        <div class="card-body"><p class="eyebrow">03 / SMART SPACES</p><h3>Computer Lab Digital Twin</h3><p>Models a 12-seat lab and forecasts room temperature, switching cooling, lighting, and workstations as occupancy changes.</p><ul class="tags" aria-label="Technologies"><li>Blender</li><li>Python</li><li>NumPy</li></ul><div class="card-links"><a href="https://github.com/AbdeltawabAli/digital-twin-computer-lab">Source &amp; setup <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli/digital-twin-computer-lab/blob/main/demo/smart_lab_final.mp4">Demo in Arabic <span aria-hidden="true">↗</span></a></div></div>
       </article>
     </div>
-    <p class="section-note">Both projects are simulations with no connected physical equipment. Dashboard readings are simulated, not field measurements.</p>
+    <p class="section-note">Both digital twins are simulations with no connected physical equipment. Dashboard readings are simulated, not field measurements.</p>
   </section>
 
-  <section class="archive section" aria-labelledby="archive-label"><div class="shell">
-    <div class="section-intro"><div><p class="eyebrow"><span class="num">02</span> / PROJECTS &amp; NOTEBOOKS</p><h2 id="archive-label">More selected work</h2></div><p>Language models, vision, and data analysis. Each repository includes scope and setup notes.</p></div>
-    <div class="project-grid">
-      <article><p class="eyebrow">01 / LANGUAGE MODELS</p><h3><a href="https://github.com/AbdeltawabAli/institute-smart-assistant">Institute Smart Assistant <span aria-hidden="true">↗</span></a></h3><p>Arabic question-answering prototype that cites lecture pages when it finds relevant course material and flags fallback answers.</p></article>
-      <article><p class="eyebrow">02 / NLP</p><h3><a href="https://github.com/AbdeltawabAli/depi-emotion-analysis">DEPI Emotion Analysis <span aria-hidden="true">↗</span></a></h3><p>Archived benchmark notebooks fine-tune a BERT classifier on labeled text and outline experiments with other transformer models.</p></article>
-      <article><p class="eyebrow">03 / COMPUTER VISION</p><h3><a href="https://github.com/AbdeltawabAli/bird-species-classification">Bird Species Classification <span aria-hidden="true">↗</span></a></h3><p>Attributed archive that uses EfficientNetB0 for image classification and Grad-CAM to inspect an example prediction.</p></article>
-      <article><p class="eyebrow">04 / APPLIED ML</p><h3><a href="https://github.com/AbdeltawabAli/breast-cancer-survival-prediction">Breast Cancer Survival Prediction <span aria-hidden="true">↗</span></a></h3><p>Compares classifiers for a recorded status label. An educational study, not a prediction of survival time or a clinical tool.</p></article>
-      <article><p class="eyebrow">05 / APPLIED ML</p><h3><a href="https://github.com/AbdeltawabAli/heart-disease-classification">Heart Disease Classification <span aria-hidden="true">↗</span></a></h3><p>Offline notebook that trains and checks a random forest on external tabular data. Not intended for clinical use.</p></article>
-      <article><p class="eyebrow">06 / DATA ANALYSIS</p><h3><a href="https://github.com/AbdeltawabAli/youtube-trending-videos-analysis">YouTube Trending Videos Analysis <span aria-hidden="true">↗</span></a></h3><p>Attributed archive exploring title lengths, frequent words, views, and correlations in historical US trending-video entries.</p></article>
+  <section class="archive section" id="projects" aria-labelledby="archive-label"><div class="shell">
+    <div class="section-intro"><div><p class="eyebrow"><span class="num">02</span> / GITHUB CATALOG</p><h2 id="archive-label">Projects &amp; notebooks</h2></div><p>Browse the GitHub collection by topic. Learning notebooks, credited adaptations, and code reimplementations are labeled so they are easy to tell apart.</p></div>
+    <div class="catalog">
+      <details open>
+        <summary><span>Language, search &amp; text</span><span class="count">7 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/institute-smart-assistant">Institute Smart Assistant <span aria-hidden="true">↗</span></a>
+          <span class="kind">Prototype</span><p>Answers questions in Arabic and cites course pages when it finds relevant material; it labels fallback answers.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/depi-emotion-analysis">DEPI Emotion Analysis <span aria-hidden="true">↗</span></a>
+          <span class="kind">Benchmark archive</span><p>Fine-tunes BERT on labeled text and records experiments with other transformer models.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/depi-reddit-fake-news-detection">DEPI Reddit Label Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Benchmark archive</span><p>Compares word-based classifiers and neural models for predicting the competition labels on Reddit titles.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/english-hindi-machine-translation">English-to-Hindi Machine Translation <span aria-hidden="true">↗</span></a>
+          <span class="kind">Credited adaptation</span><p>Archives an LSTM translation example trained on paired English and Hindi sentences.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/sms-spam-classifier-reimplementation">SMS Spam Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Trains a text classifier on fictional messages and tests on unseen phrase families.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/hate-speech-triage-reimplementation">Moderation Triage <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Uses fictional text and a score threshold to show how items can be routed to a review queue.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/resume-skills-matching-reimplementation">Résumé Skills Matching <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Compares fictional skills to a sample role and explains missing requirements and weighted matches.</p></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span>Vision &amp; image processing</span><span class="count">5 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/chest-xray-pneumonia">Chest X-Ray Pneumonia Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Trains a convolutional classifier on labeled chest X-rays as a learning experiment, not for clinical use.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/bird-species-classification">Bird Species Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Credited adaptation</span><p>Uses EfficientNetB0 to classify bird images and Grad-CAM to inspect an example prediction.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/data-augmentation-in-deep-learning">Data Augmentation in Deep Learning <span aria-hidden="true">↗</span></a>
+          <span class="kind">Tutorial adaptation</span><p>Compares TensorFlow image classifiers trained with and without image augmentation.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/neural-network-classification-reimplementation">Neural Network Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Trains a small neural network to classify generated disks, squares, and crosses.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/pencil-sketch-image-reimplementation">Pencil Sketch with Python <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Combines edges and shading to turn a grayscale input into a pencil-like drawing.</p></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span>Health &amp; survey data</span><span class="count">5 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/breast-cancer-classification">Breast Cancer Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Compares scikit-learn classifiers on tabular data using stratified cross-validation.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/breast-cancer-survival-prediction">Breast Cancer Status Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Compares models on a recorded status label, not survival time. Not for clinical use.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/heart-disease-classification">Heart Disease Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Checks a random forest on external tabular data. Not intended for clinical use.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/student-mental-health-survey">Student Mental Health Survey <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Explores survey fields and uses a decision tree to illustrate basic classification.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/covid-vaccine-sentiment-analysis">COVID-19 Vaccine Sentiment Analysis <span aria-hidden="true">↗</span></a>
+          <span class="kind">Notebook archive</span><p>Uses VADER and exploratory plots to study sentiment in an external tweet dataset.</p></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span>Tabular ML &amp; anomaly detection</span><span class="count">8 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/weather-type-classification">Weather Type Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Compares trees, forests, nearest neighbors, and naive Bayes on tabular weather observations.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/airline-passenger-satisfaction">Airline Passenger Satisfaction <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Compares several supervised models for classifying responses in a passenger survey.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/mushroom-overload-classification">Mushroom Overload Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Prepares tabular mushroom data and compares trees, forests, and nearest neighbors.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/android-malware-detection">Android Network Flow Classification <span aria-hidden="true">↗</span></a>
+          <span class="kind">Defensive ML notebook</span><p>Compares classifiers using labeled tabular network flows; no malware samples are needed.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/card-transaction-anomaly-reimplementation">Transaction Anomaly Detection <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Ranks synthetic transactions for review with an Isolation Forest and an amount-only baseline.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/mobile-phone-price-tiers-reimplementation">Mobile Phone Price Tiers <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Classifies generated phone specifications into three price tiers with a majority-class baseline.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/linear-regression-visualization-reimplementation">Visualizing Linear Regression <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Plots a least-squares fit and prediction residuals using generated data.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/waiter-tip-model-reimplementation">Restaurant Tip Prediction <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Compares ridge regression and a fixed-rate baseline on fictional restaurant checks.</p></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span>Forecasting &amp; markets</span><span class="count">4 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/stock-lstm-forecast-reimplementation">Stock Forecasting with an LSTM <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Implements a small NumPy LSTM and compares its forecasts on a synthetic series with a last-value baseline.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/gold-price-forecast-reimplementation">Gold Price Forecasting <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Uses rolling validation to compare a regularized linear model with a no-change baseline on a synthetic series.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/cryptocurrency-price-forecast-reimplementation">Cryptocurrency Price Forecasting <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Tests whether lagged returns and volatility help forecast the next step in a synthetic asset series.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/top-companies-stock-data">Top Companies Stock Data <span aria-hidden="true">↗</span></a>
+          <span class="kind">Educational notebook</span><p>Explores historical stock tables and tries tree-based classification. It is not a forecasting service.</p></li>
+        </ul>
+      </details>
+      <details>
+        <summary><span>Data exploration &amp; exercises</span><span class="count">5 projects</span></summary>
+        <ul class="catalog-list">
+        <li><a href="https://github.com/AbdeltawabAli/linkedin-profiles-and-jobs-data">LinkedIn Profiles and Jobs Data <span aria-hidden="true">↗</span></a>
+          <span class="kind">Exploratory notebook</span><p>Explores employment, profile, and company fields in an external table.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/youtube-trending-videos-analysis">YouTube Trending Videos Analysis <span aria-hidden="true">↗</span></a>
+          <span class="kind">Credited adaptation</span><p>Explores title lengths, frequent words, and views in a historical US trending-video dataset.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/instagram-reach-analysis-reimplementation">Instagram Reach Analysis <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Models post reach and examines channel mix and visits using fictional records.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/zed-2005-match-analysis">ZED 2005 Match Analysis <span aria-hidden="true">↗</span></a>
+          <span class="kind">Exploratory notebook</span><p>Summarizes and visualizes team and player performance fields from a local match table.</p></li>
+        <li><a href="https://github.com/AbdeltawabAli/snake-game-reimplementation">Snake: A Grid Game <span aria-hidden="true">↗</span></a>
+          <span class="kind">Reimplementation</span><p>Implements grid movement, collision, and food placement with an optional Pygame window.</p></li>
+        </ul>
+      </details>
     </div>
-    <a class="button ghost archive-cta" href="https://github.com/AbdeltawabAli?tab=repositories">Browse GitHub repositories <span aria-hidden="true">↗</span></a>
+    <div class="card-links catalog-links"><a href="https://github.com/AbdeltawabAli/kaggle-notebook-index">Kaggle notebook index &amp; credits <span aria-hidden="true">↗</span></a><a href="https://github.com/AbdeltawabAli?tab=repositories">Browse GitHub repositories <span aria-hidden="true">↗</span></a></div>
   </div></section>
 
   <section class="shell section" id="about" aria-labelledby="about-label">
@@ -83,6 +205,6 @@
 
   <section class="shell contact" id="contact" aria-labelledby="contact-label"><div class="contact-panel"><div><p class="eyebrow"><span class="num">04</span> / CONTACT</p><h2 id="contact-label">Get in touch.</h2><p>Connect on LinkedIn or explore the code on GitHub.</p></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/abdeltawab-ali-a66b56292/">LinkedIn <span aria-hidden="true">↗</span></a><a class="button ghost" href="https://github.com/AbdeltawabAli">GitHub <span aria-hidden="true">↗</span></a></div></div></section>
 </main>
-<footer class="shell footer"><span>Abdeltawab Ali Bekheit</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+<footer class="shell footer"><span>Abdeltawab Ali Bekheit · <a href="https://github.com/AbdeltawabAli/AbdeltawabAli.github.io">Site source <span aria-hidden="true">↗</span></a></span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
